@@ -1,14 +1,14 @@
 # MoveInSync Review Intelligence — Executive Recommendations
 
-*Dataset: 3239 written reviews, 2025-09-29 to 2026-11-28. Source: google_play_scraper:in:en:newest. Collected: 2026-11-30T12:49:31Z.*
+*Dataset: 3263 written reviews, 2025-09-29 to 2026-12-05. Source: google_play_scraper:in:en:newest. Collected: 2026-12-07T12:32:21Z.*
 
 ## 1. Executive summary
 
-- **Displayed Google Play rating:** 4.642851 (store-wide, all star ratings). **Sample mean of written reviews:** 3.84 (n=3239). These are different metrics.
-- **Negative reviews (1–2★):** 869 of 3239 sampled reviews (26.8%).
-- **Booking and cancellation** appears in 89 of 869 negative reviews (10.2%); owner type: mixed.
-- **Login, authentication and account access** appears in 66 of 869 negative reviews (7.6%); owner type: app.
-- **Driver, cab and transport operations** appears in 176 of 869 negative reviews (20.3%); owner type: ops.
+- **Displayed Google Play rating:** 4.6405816 (store-wide, all star ratings). **Sample mean of written reviews:** 3.84 (n=3263). These are different metrics.
+- **Negative reviews (1–2★):** 880 of 3263 sampled reviews (27.0%).
+- **Booking and cancellation** appears in 91 of 880 negative reviews (10.3%); owner type: mixed.
+- **Driver, cab and transport operations** appears in 179 of 880 negative reviews (20.3%); owner type: ops.
+- **Login, authentication and account access** appears in 66 of 880 negative reviews (7.5%); owner type: app.
 
 Percentages are keyword-rule matches, multi-label (can sum above 100%). Causes below are hypotheses until confirmed with internal telemetry.
 
@@ -19,37 +19,37 @@ Why are Play Store ratings for the MoveInSync employee transport app poor, and w
 ## 3. Data sources, collection and sample
 
 - Collection method/status: `google-play-scraper (unofficial)`; country `in`, language `en`, sort `NEWEST`.
-- Cleaning: {"input_rows": 3000, "dropped_invalid_rating": 0, "dropped_empty_row": 0, "dropped_duplicates": 0, "missing_text": 0, "missing_date": 0, "missing_version": 300, "output_rows": 3000}
+- Cleaning: {"input_rows": 3000, "dropped_invalid_rating": 0, "dropped_empty_row": 0, "dropped_duplicates": 0, "missing_text": 0, "missing_date": 0, "missing_version": 301, "output_rows": 3000}
 - Selection bias: only users who chose to write a review are included; written reviews skew towards strong opinions and are not representative of all employees or rides.
 
 ## 4. Rating and negative-review evidence
 
-| Rating | Count | % of sample (n=3239) |
+| Rating | Count | % of sample (n=3263) |
 |---|---|---|
-| 1★ | 771 | 23.8% |
-| 2★ | 98 | 3.0% |
-| 3★ | 82 | 2.5% |
+| 1★ | 781 | 23.9% |
+| 2★ | 99 | 3.0% |
+| 3★ | 83 | 2.5% |
 | 4★ | 201 | 6.2% |
-| 5★ | 2087 | 64.4% |
+| 5★ | 2099 | 64.3% |
 
-Period comparison (last 30 days vs previous 30, anchored 2026-11-28): negative share 28.5% → 23.4% (n=221 → 167).
+Period comparison (last 30 days vs previous 30, anchored 2026-12-05): negative share 28.4% → 26.4% (n=225 → 140).
 
-## 5. Top complaint themes (denominator = 869 negative reviews)
+## 5. Top complaint themes (denominator = 880 negative reviews)
 
 | Theme | Owner type | Count | % of negative |
 |---|---|---|---|
-| Other or insufficient evidence | n/a | 387 | 44.5% |
-| Driver, cab and transport operations | ops | 176 | 20.3% |
-| Pickup/drop timing and ETA accuracy | mixed | 94 | 10.8% |
-| Booking and cancellation | mixed | 89 | 10.2% |
-| Live tracking and GPS accuracy | mixed | 82 | 9.4% |
-| Login, authentication and account access | app | 66 | 7.6% |
-| Customer support and issue resolution | ops | 61 | 7.0% |
-| UI/UX and navigation | app | 57 | 6.6% |
+| Other or insufficient evidence | n/a | 390 | 44.3% |
+| Driver, cab and transport operations | ops | 179 | 20.3% |
+| Pickup/drop timing and ETA accuracy | mixed | 94 | 10.7% |
+| Booking and cancellation | mixed | 91 | 10.3% |
+| Live tracking and GPS accuracy | mixed | 84 | 9.5% |
+| Login, authentication and account access | app | 66 | 7.5% |
+| Customer support and issue resolution | ops | 62 | 7.0% |
+| UI/UX and navigation | app | 57 | 6.5% |
 | Crashes, freezing and app stability | app | 56 | 6.4% |
-| Performance, speed and loading | app | 41 | 4.7% |
-| Safety, OTP and driver verification | ops | 35 | 4.0% |
-| Notifications and check-in | app | 32 | 3.7% |
+| Performance, speed and loading | app | 42 | 4.8% |
+| Safety, OTP and driver verification | ops | 36 | 4.1% |
+| Notifications and check-in | app | 33 | 3.8% |
 | Route planning and pickup order | ops | 29 | 3.3% |
 | Permissions and privacy | app | 8 | 0.9% |
 
@@ -58,17 +58,17 @@ Period comparison (last 30 days vs previous 30, anchored 2026-11-28): negative s
 **Booking and cancellation**
 - [6663f7b1-7087-45e5-9320-c8a7fbfc6307] 1★, 2026-07-07: “The recent updates in the UI have made the app very difficult to use. Booking a shuttle is now a 2 step process previously it used to be 1. I got confused and thought I had booked a cab while I hadn't. Was too late in realising that. Such major changes need to be released in a better way rather than”
 - [fd4e8200-294d-4877-b4f5-b1e12528ce8d] 1★, 2026-07-15: “does not let you book a bus if location accuracy is off. why do you need location accuracy? are you going to bring the bus to my house? well it does not even let you scan QR code now without location accuracy. thanks guys. any more ways you can make your app more useless?”
-- [da4ad9ad-acbe-4600-8d32-46883fab9fdd] 1★, 2026-08-31: “There should be an option to directly search for seat number instead of using the map. There should be an option to set default floor in app and portal. Multiple times for multiple people, the seat number (booking shows but without desk allocation) gets removed for bookings which is a major bug”
+- [941d8a90-37b9-4f3c-93dc-84a6667ddddc] 1★, 2025-12-02: “Many issues with this app. some booking not reflected and not reflecting correctly on the driver's end. Thus making me look like a liar. RESULT? I HAVE 2 DRIVER'S AS AN ENEMY COMPLAINING TO ME. I AM SHOWING THE PROOF I HAVE MADE CORRECT BOOKINGS AND THEY DID NOT EVEN BOTHERED TO LOOK AT IT. AND THEY”
+
+**Driver, cab and transport operations**
+- [c158c05c-7985-49cd-bebb-1be703e0ca50] 1★, 2026-06-11: “The GPS tracking system is often unreliable and sometimes shows the driver at an incorrect location, which can lead to unnecessary delays. In addition, the estimated arrival time displayed by the GPS tracker is frequently inaccurate, and the pickup time is rarely synchronized correctly. This has occ”
+- [7e184ad5-066a-4d36-b7a0-73a0a56bf8a3] 1★, 2026-06-29: “I had a suggestion to add a smart notification feature to remind the user for check-in after the vehicle crosses their pickup point. Sometimes, the vehicle arrives late or we miss by mistake to check-in, then we are marked as "No show" and it comes as a surprise. Introducing this one feature will he”
+- [fdc328ac-2980-4425-85ba-86105f68fb3b] 1★, 2025-11-07: “App has very poor logic of setting zoom level and automatically reset it every 30 seconds. When user is waiting for cab at source why you want to keep the destination also in the view? which makes impossible to see how far the cab is. suggestion to keep one point at a time in focus while boarding pi”
 
 **Login, authentication and account access**
 - [3e3d8c85-29ba-4636-bb62-ecaf17ffb6c9] 1★, 2026-01-08: “This app is the worst. Not able to login via phone/email as the OTP is not received. The most disgusting thing is, it won't give any message whether the user's mobile/email is registered or not. Without this basic information, how can one know that their details are registered.”
 - [4cffdcf2-c19c-4563-b399-0812472c79fd] 1★, 2026-04-15: “Worst user interface. App doesn't even load once you login using your official id. It just says "Something went wrong". Tried uninstalling and installing a couple of times but getting the same error message.”
 - [7db8a68d-ea44-4449-96c4-c1233f9fcdd6] 1★, 2026-04-21: “I'm unable to login it's fluctuating while I'm opening the app. Just look into this issue”
-
-**Driver, cab and transport operations**
-- [fdc328ac-2980-4425-85ba-86105f68fb3b] 1★, 2025-11-07: “App has very poor logic of setting zoom level and automatically reset it every 30 seconds. When user is waiting for cab at source why you want to keep the destination also in the view? which makes impossible to see how far the cab is. suggestion to keep one point at a time in focus while boarding pi”
-- [c158c05c-7985-49cd-bebb-1be703e0ca50] 1★, 2026-06-11: “The GPS tracking system is often unreliable and sometimes shows the driver at an incorrect location, which can lead to unnecessary delays. In addition, the estimated arrival time displayed by the GPS tracker is frequently inaccurate, and the pickup time is rarely synchronized correctly. This has occ”
-- [7e184ad5-066a-4d36-b7a0-73a0a56bf8a3] 1★, 2026-06-29: “I had a suggestion to add a smart notification feature to remind the user for check-in after the vehicle crosses their pickup point. Sometimes, the vehicle arrives late or we miss by mistake to check-in, then we are marked as "No show" and it comes as a surprise. Introducing this one feature will he”
 
 **Crashes, freezing and app stability**
 - [c43e13cd-0b94-40a0-b3a2-d4c59b14f049] 1★, 2026-04-28: “Worst experience with this app, there is no perfect timing scheduled it changes very badly and when we try to contact the driver no response the auto reply comes (looks like the driver is not responding) and there should be a chat box for me and the driver to connect at least through msg. Please Mov”
@@ -90,19 +90,19 @@ Priority score = frequency % × severity (analyst estimate 1–5) × keyword con
 
 | # | Theme | Share of negative | Score | Owner | Effort (est.) | Proposed fix | Success metric |
 |---|---|---|---|---|---|---|---|
-| 1 | Booking and cancellation | 10.2% (89/869) | 13.5 | Product + Backend | M | Review booking/cancellation funnel drop-offs; surface cut-off rules and failure reasons inside the app; reduce steps to book/cancel. | Booking completion rate; cancellation-failure rate (needs internal access) |
-| 2 | Login, authentication and account access | 7.6% (66/869) | 13.5 | Backend + Mobile engineering | M | Audit login/OTP/session failure logs; add clear error states and retry; verify SMS/OTP delivery provider success rates. | Login success rate (needs internal access) |
-| 3 | Driver, cab and transport operations | 20.3% (176/869) | 13.2 | Operations | L | Route to fleet/vendor management; this is mainly NOT an app defect. | Operations NPS / vendor SLA (needs internal access) |
-| 4 | Crashes, freezing and app stability | 6.4% (56/869) | 10.9 | Mobile engineering | M | Pull crash clusters from Play Console Android Vitals / Crashlytics for the app versions named in reviews; reproduce top stack traces; ship a hotfix for top-3 clusters. | Crash-free sessions; ANR rate (needs internal access) |
-| 5 | Pickup/drop timing and ETA accuracy | 10.8% (94/869) | 9.1 | Backend + Operations | L | Measure ETA vs actual arrival error; separate algorithm error from late operations; show confidence/ETA ranges. | ETA absolute error p50/p90 (needs internal access) |
-| 6 | Live tracking and GPS accuracy | 9.4% (82/869) | 8.0 | Mobile + Backend | L | Compare reported vehicle position with driver-app GPS pings; inspect update interval/staleness; add 'last updated' timestamp. | Position staleness p95; tracking-related complaint share |
-| 7 | Customer support and issue resolution | 7.0% (61/869) | 7.0 | Support | M | Measure first-response and resolution time; add in-app issue reporting with ticket status; reply to negative reviews. | First-response time; developer-reply coverage |
-| 8 | Safety, OTP and driver verification | 4.0% (35/869) | 6.7 | Operations + Product | M | Triage safety-tagged reviews manually within 48h; confirm driver verification and OTP flows work end-to-end. | Safety incident reports per 10k trips (needs internal access) |
-| 9 | Performance, speed and loading | 4.7% (41/869) | 4.8 | Mobile engineering | M | Profile cold start and key screens; cache roster/trip data; measure on low-end devices. | Cold-start time p90; screen load p90 |
-| 10 | Notifications and check-in | 3.7% (32/869) | 4.7 | Mobile + Backend | M | Audit push delivery (FCM) and notification settings flows; handle OEM battery-optimisation kills; add fallback SMS for critical alerts. | Push delivery/open rate (needs internal access) |
-| 11 | UI/UX and navigation | 6.6% (57/869) | 4.5 | Product design | M | Run usability review on top-complaint flows after defects are fixed. | Task completion rate in usability tests |
-| 12 | Route planning and pickup order | 3.3% (29/869) | 2.3 | Operations | L | Review routing rules and pickup sequence complaints with routing team; communicate sequence changes in advance. | Route-related complaint share |
-| 13 | Permissions and privacy | 0.9% (8/869) | 1.9 | Product + Legal | S | Review permission prompts and privacy copy; request only needed permissions. | Permission-denial rate |
+| 1 | Booking and cancellation | 10.3% (91/880) | 13.6 | Product + Backend | M | Review booking/cancellation funnel drop-offs; surface cut-off rules and failure reasons inside the app; reduce steps to book/cancel. | Booking completion rate; cancellation-failure rate (needs internal access) |
+| 2 | Driver, cab and transport operations | 20.3% (179/880) | 13.4 | Operations | L | Route to fleet/vendor management; this is mainly NOT an app defect. | Operations NPS / vendor SLA (needs internal access) |
+| 3 | Login, authentication and account access | 7.5% (66/880) | 13.3 | Backend + Mobile engineering | M | Audit login/OTP/session failure logs; add clear error states and retry; verify SMS/OTP delivery provider success rates. | Login success rate (needs internal access) |
+| 4 | Crashes, freezing and app stability | 6.4% (56/880) | 10.9 | Mobile engineering | M | Pull crash clusters from Play Console Android Vitals / Crashlytics for the app versions named in reviews; reproduce top stack traces; ship a hotfix for top-3 clusters. | Crash-free sessions; ANR rate (needs internal access) |
+| 5 | Pickup/drop timing and ETA accuracy | 10.7% (94/880) | 9.0 | Backend + Operations | L | Measure ETA vs actual arrival error; separate algorithm error from late operations; show confidence/ETA ranges. | ETA absolute error p50/p90 (needs internal access) |
+| 6 | Live tracking and GPS accuracy | 9.5% (84/880) | 8.1 | Mobile + Backend | L | Compare reported vehicle position with driver-app GPS pings; inspect update interval/staleness; add 'last updated' timestamp. | Position staleness p95; tracking-related complaint share |
+| 7 | Customer support and issue resolution | 7.0% (62/880) | 7.0 | Support | M | Measure first-response and resolution time; add in-app issue reporting with ticket status; reply to negative reviews. | First-response time; developer-reply coverage |
+| 8 | Safety, OTP and driver verification | 4.1% (36/880) | 6.9 | Operations + Product | M | Triage safety-tagged reviews manually within 48h; confirm driver verification and OTP flows work end-to-end. | Safety incident reports per 10k trips (needs internal access) |
+| 9 | Performance, speed and loading | 4.8% (42/880) | 4.9 | Mobile engineering | M | Profile cold start and key screens; cache roster/trip data; measure on low-end devices. | Cold-start time p90; screen load p90 |
+| 10 | Notifications and check-in | 3.8% (33/880) | 4.9 | Mobile + Backend | M | Audit push delivery (FCM) and notification settings flows; handle OEM battery-optimisation kills; add fallback SMS for critical alerts. | Push delivery/open rate (needs internal access) |
+| 11 | UI/UX and navigation | 6.5% (57/880) | 4.4 | Product design | M | Run usability review on top-complaint flows after defects are fixed. | Task completion rate in usability tests |
+| 12 | Route planning and pickup order | 3.3% (29/880) | 2.3 | Operations | L | Review routing rules and pickup sequence complaints with routing team; communicate sequence changes in advance. | Route-related complaint share |
+| 13 | Permissions and privacy | 0.9% (8/880) | 1.9 | Product + Legal | S | Review permission prompts and privacy copy; request only needed permissions. | Permission-denial rate |
 
 Baselines for each metric must come from internal data; targets are to be set by the team and are not predictions.
 
@@ -119,15 +119,15 @@ Crash-free sessions, login success, booking completion, ETA error, notification 
 
 ## 11. Risks, assumptions and limitations
 
-- Keyword classification is imprecise; see `reports/methodology.md` for the validation procedure. Classification coverage: 77.3% of reviews matched a category; 44.5% of negative reviews unclassified.
-- Reply coverage: {'observable': True, 'overall_pct': 2.7, 'overall_denominator': 3239, 'negative_pct': 3.8, 'negative_denominator': 869}
+- Keyword classification is imprecise; see `reports/methodology.md` for the validation procedure. Classification coverage: 77.3% of reviews matched a category; 44.3% of negative reviews unclassified.
+- Reply coverage: {'observable': True, 'overall_pct': 2.7, 'overall_denominator': 3263, 'negative_pct': 3.8, 'negative_denominator': 880}
 - No causal claims about releases are made.
 
 ## 12. Recurring monitoring
 
 `python -m src.pipeline --collect` (or `--import-csv`) weekly; flags are written to `data/latest_flags.json`.
 
-**Current flags:** 'Driver, cab and transport operations' share of negative reviews rose +11.8 pp (19.0% -> 30.8%)
+**Current flags:** 'Driver, cab and transport operations' share of negative reviews rose +13.6 pp (18.8% -> 32.4%)
 
 ## 13. Tools and methodology
 
